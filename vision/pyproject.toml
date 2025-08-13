@@ -1,0 +1,10 @@
+
+[project]
+name = "metal-arm-bp"
+version = "0.1.0"
+description = "Manipulator control and vision (best-practice layout)"
+requires-python = ">=3.10"
+dependencies = ["loguru"]
+
+[project.scripts]
+metal-arm = "main:main"
